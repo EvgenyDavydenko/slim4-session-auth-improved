@@ -1,0 +1,14 @@
+{% extends "layout.html.twig" %}
+
+{% block content %}
+    <h2>Вход в систему</h2>
+    <form action="/login" method="post">
+        <label>Email:</label><br>
+        <input type="email" name="email" placeholder="john_doe@mail.com"><br><br>
+        
+        <label>Password:</label><br>
+        <input type="password" name="password" placeholder="******"><br><br>
+        
+        <button type="submit">Войти</button>
+    </form>
+{% endblock %}

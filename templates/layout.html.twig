@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SlimPHP Session</title>
+    <style>body { font-family: sans-serif; padding: 20px; }</style>
+</head>
+<body>
+    {% if error %}
+        <div style="background: #ffebee; color: #c62828; padding: 10px; border: 1px solid #c62828; margin-bottom: 20px;">
+            {{ error }}
+        </div>
+    {% endif %}
+    
+    {{ block('content') }}
+</body>
+</html>
